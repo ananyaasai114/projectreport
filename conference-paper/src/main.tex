@@ -1,0 +1,31 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{hyperref}
+\usepackage{cite}
+
+\input{preamble.tex}
+
+\begin{document}
+
+\title{Your Paper Title Here}
+\author{Your Name \\
+        Your Institution \\
+        \texttt{your.email@example.com}}
+\date{\today}
+
+\maketitle
+
+\input{sections/01_abstract.tex}
+\input{sections/02_introduction.tex}
+\input{sections/03_related_work.tex}
+\input{sections/04_methodology.tex}
+\input{sections/05_experiments.tex}
+\input{sections/06_results.tex}
+\input{sections/07_conclusion.tex}
+
+\bibliographystyle{plain}
+\bibliography{../bib/references}
+
+\end{document}

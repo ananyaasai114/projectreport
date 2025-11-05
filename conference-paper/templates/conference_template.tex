@@ -1,0 +1,41 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{hyperref}
+\usepackage{cite}
+
+\title{Your Paper Title Here}
+\author{Your Name \\ Your Institution}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This is the abstract of your paper. It should summarize the key points and findings of your research.
+\end{abstract}
+
+\section{Introduction}
+\input{sections/02_introduction}
+
+\section{Related Work}
+\input{sections/03_related_work}
+
+\section{Methodology}
+\input{sections/04_methodology}
+
+\section{Experiments}
+\input{sections/05_experiments}
+
+\section{Results}
+\input{sections/06_results}
+
+\section{Conclusion}
+\input{sections/07_conclusion}
+
+\bibliographystyle{plain}
+\bibliography{../bib/references}
+
+\end{document}
